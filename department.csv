@@ -1,0 +1,7 @@
+S.NO.,Name of the Department,NO. of  Patients received by Departments(in a month), Name of Equipments used in Departments,Quantity of Equipments
+1,CARDIOLOGY,60,"clamps,forceps,needle holders",30 each
+2,DENTISTRY,120,"dental drill,suction,dental syringe,saliva ejector","5 , 4 , 6 , 3"
+3,ANESTHESIOLOGY,80,"anesthesia machine,oxygen mask,syringe","3 , 50 , 150"
+4,NURSING,180,"thermometer,bandage,sanitizer,alcohol wipes","35 , 1200 , 86 , 165"
+5,RADIOLOGY,95,"ultrasonography machine,x-ray,CT scan,linear accelerator","3 , 4 , 3 , 2"
+6,OPHTHALMOLOGY,125,"ophthalmoscope,slit lamp,phoropter","3 , 4 , 3"
